@@ -1,0 +1,6 @@
+OS:                 Darwin 25.6.0 (arm64)
+Python:             3.9.6
+Case-sensitive FS:  False
+Directory listing:  ['config.json']
+Opening:            Config.json
+Result:             PASS (loaded {'service': 'ci-case-sensitivity-demo', 'status': 'ok'}) in 1.15 ms
