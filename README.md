@@ -26,3 +26,14 @@ Opening:            Config.json
 Result:             PASS (loaded {'service': 'ci-case-sensitivity-demo', 'status': 'ok'}) in 1.15 ms
 EXIT_CODE=0
 ```
+
+## Real Output Observed on Linux CI (`ubuntu_output.txt`, GitHub Actions run `51225918335`)
+```text
+OS:                 Linux 7.0.0-1024-azure (x86_64)
+Python:             3.11.18
+Case-sensitive FS:  True
+Directory listing:  ['config.json']
+Opening:            Config.json
+Result:             FAIL (FileNotFoundError: [Errno 2] No such file or directory: 'Config.json') in 0.92 ms
+Process completed with exit code 1.
+```
